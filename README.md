@@ -7,7 +7,7 @@ A modern, responsive landing page built from a Figma design for a Frontend Devel
 Add your deployed URL here:
 
 ```text
-https://your-project.vercel.app
+https://infotech-services-assignment-smoky.vercel.app/
 ```
 
 ## GitHub Repository
@@ -15,7 +15,7 @@ https://your-project.vercel.app
 Add your repository URL here:
 
 ```text
-https://github.com/your-username/repository-name
+https://github.com/shivamvermajss
 ```
 
 ---
